@@ -1,0 +1,20 @@
+
+Call:
+lm(formula = satisfaction_score ~ age, data = merged)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.12456 -1.05163 -0.07143  0.91399  1.95983 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 2.0182937  0.0402319  50.167   <2e-16 ***
+age         0.0010418  0.0007424   1.403    0.161    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.832 on 6423 degrees of freedom
+  (246 observations deleted due to missingness)
+Multiple R-squared:  0.0003065,	Adjusted R-squared:  0.0001509 
+F-statistic: 1.969 on 1 and 6423 DF,  p-value: 0.1606
+
